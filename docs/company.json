@@ -1,0 +1,10 @@
+{
+  "id": "37928029",
+  "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
+  "brand": "BNP PARIBAS",
+  "status": "activ",
+  "location": ["București"],
+  "website": ["https://www.romania.bnpparibas.com"],
+  "career": ["https://www.romania.bnpparibas.com/en/jobs/"],
+  "scraperFile": "https://github.com/peviitor-scrapers/bnp-paribas-sa-paris-sucursala-bucuresti-nodejs-scraper/actions/workflows/job-seeker-ro-spider.yml"
+}

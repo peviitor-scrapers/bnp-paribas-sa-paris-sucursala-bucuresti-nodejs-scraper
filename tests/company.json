@@ -1,0 +1,56 @@
+{
+  "validatedAt": "2026-12-02T00:00:00.000Z",
+  "source": "CUIScan",
+  "brand": "BNP PARIBAS",
+  "anaf": {
+    "cui": 37928029,
+    "name": "BNP Paribas S.A. Paris Sucursala Bucuresti",
+    "address": "MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.46D-46E-48, OREGON PARK. CLĂDIREA C, ET.6",
+    "registrationNumber": "J2017011832403",
+    "phone": "",
+    "fax": "",
+    "postalCode": "",
+    "caenCode": "6419",
+    "iban": "",
+    "registrationState": "TRANSFER(SOSIRE) din data 28.10.2019",
+    "registrationDate": "2017-07-10",
+    "fiscalAuthority": "Direcţia Generală de Administrare a Marilor Contribuabili",
+    "ownershipForm": "ALTE FORME DE PROPRIETATE",
+    "organizationForm": "PERSOANA JURIDICA",
+    "legalForm": "ALTE FORME JURIDICE",
+    "vatRegistered": true,
+    "inactive": false,
+    "eFacturaRegistered": false,
+    "headquartersAddress": {
+      "street": "Şos. Pipera",
+      "number": "46D-46E-48",
+      "locality": "Bucureşti Sectorul 2",
+      "county": "MUNICIPIUL BUCUREŞTI",
+      "country": "",
+      "postalCode": ""
+    },
+    "onrcStatus": 0,
+    "onrcStatusLabel": "Funcțiune"
+  },
+  "peviitor": {
+    "id": "37928029",
+    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
+    "brand": "BNP PARIBAS",
+    "group": "BNP Paribas Group",
+    "status": "activ",
+    "website": ["https://www.romania.bnpparibas.com"],
+    "career": ["https://www.romania.bnpparibas.com/en/jobs/"],
+    "lastScraped": "2026-12-02",
+    "scraperFile": "https://github.com/peviitor-scrapers/bnp-paribas-sa-paris-sucursala-bucuresti-nodejs-scraper/actions/workflows/job-seeker-ro-spider.yml"
+  },
+  "summary": {
+    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
+    "cif": "37928029",
+    "active": true,
+    "address": "MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.46D-46E-48, OREGON PARK. CLĂDIREA C, ET.6",
+    "registrationNumber": "J2017011832403",
+    "caenCode": "6419",
+    "vatRegistered": true,
+    "eFacturaRegistered": false
+  }
+}
