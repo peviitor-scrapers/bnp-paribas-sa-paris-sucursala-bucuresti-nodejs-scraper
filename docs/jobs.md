@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.46D-46E-48, OREGON PARK. CLĂDIREA C, ET.6 |
 | Website | [https://www.romania.bnpparibas.com](https://www.romania.bnpparibas.com) |
 | Careers | [https://www.romania.bnpparibas.com/en/jobs/](https://www.romania.bnpparibas.com/en/jobs/) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-04 |
 
 ## Current Job Listings (24)
 
-_Generated: 2026-12-02T09:10:00.841Z_
+_Generated: 2026-12-04T06:41:06.143Z_
 
 ### Credit Analyst (basic)
 
@@ -61,6 +61,14 @@ _Generated: 2026-12-02T09:10:00.841Z_
 - **Work Mode:** hybrid
 - **Location:** București
 - **Tags:** java, agile, sql, git, jenkins
+- **Status:** scraped
+
+### Scrum Master with French
+
+- **URL:** [https://www.romania.bnpparibas.com/en/jobs/scrum-master-with-french/](https://www.romania.bnpparibas.com/en/jobs/scrum-master-with-french/)
+- **Work Mode:** hybrid
+- **Location:** București
+- **Tags:** agile, scrum
 - **Status:** scraped
 
 ### Chargé de Contrôle Opérationnel Permanent
@@ -115,14 +123,6 @@ _Generated: 2026-12-02T09:10:00.841Z_
 - **Work Mode:** hybrid
 - **Location:** București
 - **Tags:** java, agile
-- **Status:** scraped
-
-### Performance Testing Engineer
-
-- **URL:** [https://www.romania.bnpparibas.com/en/jobs/performance-testing-engineer/](https://www.romania.bnpparibas.com/en/jobs/performance-testing-engineer/)
-- **Work Mode:** hybrid
-- **Location:** București
-- **Tags:** java, javascript, python, aws, azure, gcp, kubernetes, rest, microservices, devops, ci/cd, git, jenkins, jmeter, grafana, dynatrace
 - **Status:** scraped
 
 ### Customer Service Officer with French skills
