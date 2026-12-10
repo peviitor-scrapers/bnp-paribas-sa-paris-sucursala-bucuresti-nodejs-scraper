@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.46D-46E-48, OREGON PARK. CLĂDIREA C, ET.6 |
 | Website | [https://www.romania.bnpparibas.com](https://www.romania.bnpparibas.com) |
 | Careers | [https://www.romania.bnpparibas.com/en/jobs/](https://www.romania.bnpparibas.com/en/jobs/) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
 ## Current Job Listings (24)
 
-_Generated: 2026-12-09T20:16:44.536Z_
+_Generated: 2026-12-10T22:11:45.007Z_
 
 ### Credit Analyst (basic)
 
@@ -69,12 +69,6 @@ _Generated: 2026-12-09T20:16:44.536Z_
 - **Work Mode:** hybrid
 - **Location:** București
 - **Tags:** agile, scrum
-- **Status:** scraped
-
-### Chargé de Contrôle Opérationnel Permanent
-
-- **URL:** [https://www.romania.bnpparibas.com/en/jobs/charge-de-controle-operationnel-permanent-2/](https://www.romania.bnpparibas.com/en/jobs/charge-de-controle-operationnel-permanent-2/)
-- **Location:** București
 - **Status:** scraped
 
 ### Legal Recovery Officer
@@ -189,4 +183,12 @@ _Generated: 2026-12-09T20:16:44.536Z_
 - **URL:** [https://www.romania.bnpparibas.com/en/jobs/business-analyste-rrhf-cognos-analytics-with-french/](https://www.romania.bnpparibas.com/en/jobs/business-analyste-rrhf-cognos-analytics-with-french/)
 - **Location:** București
 - **Tags:** sql
+- **Status:** scraped
+
+### Cobol Developer with French
+
+- **URL:** [https://www.romania.bnpparibas.com/en/jobs/cobol-developer-with-french/](https://www.romania.bnpparibas.com/en/jobs/cobol-developer-with-french/)
+- **Work Mode:** hybrid
+- **Location:** București
+- **Tags:** agile
 - **Status:** scraped
