@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.46D-46E-48, OREGON PARK. CLĂDIREA C, ET.6 |
 | Website | [https://www.romania.bnpparibas.com](https://www.romania.bnpparibas.com) |
 | Careers | [https://www.romania.bnpparibas.com/en/jobs/](https://www.romania.bnpparibas.com/en/jobs/) |
-| Last Scraped | 2026-12-11 |
+| Last Scraped | 2026-12-12 |
 
 ## Current Job Listings (24)
 
-_Generated: 2026-12-11T23:03:08.073Z_
+_Generated: 2026-12-12T21:49:38.066Z_
 
 ### Credit Analyst (basic)
 
