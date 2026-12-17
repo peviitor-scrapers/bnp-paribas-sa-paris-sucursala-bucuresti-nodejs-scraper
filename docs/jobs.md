@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.46D-46E-48, OREGON PARK. CLĂDIREA C, ET.6 |
 | Website | [https://www.romania.bnpparibas.com](https://www.romania.bnpparibas.com) |
 | Careers | [https://www.romania.bnpparibas.com/en/jobs/](https://www.romania.bnpparibas.com/en/jobs/) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (24)
+## Current Job Listings (23)
 
-_Generated: 2026-12-16T16:52:51.889Z_
+_Generated: 2026-12-17T14:02:05.723Z_
 
 ### Credit Analyst (basic)
 
@@ -61,14 +61,6 @@ _Generated: 2026-12-16T16:52:51.889Z_
 - **Work Mode:** hybrid
 - **Location:** București
 - **Tags:** java, agile, sql, git, jenkins
-- **Status:** scraped
-
-### Scrum Master with French
-
-- **URL:** [https://www.romania.bnpparibas.com/en/jobs/scrum-master-with-french/](https://www.romania.bnpparibas.com/en/jobs/scrum-master-with-french/)
-- **Work Mode:** hybrid
-- **Location:** București
-- **Tags:** agile, scrum
 - **Status:** scraped
 
 ### Legal Recovery Officer
