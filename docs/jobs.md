@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.46D-46E-48, OREGON PARK. CLĂDIREA C, ET.6 |
 | Website | [https://www.romania.bnpparibas.com](https://www.romania.bnpparibas.com) |
 | Careers | [https://www.romania.bnpparibas.com/en/jobs/](https://www.romania.bnpparibas.com/en/jobs/) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
-## Current Job Listings (23)
+## Current Job Listings (19)
 
-_Generated: 2026-12-30T13:52:46.083Z_
+_Generated: 2026-12-31T14:05:21.571Z_
 
 ### Credit Analyst (basic)
 
@@ -69,12 +69,6 @@ _Generated: 2026-12-30T13:52:46.083Z_
 - **Location:** București
 - **Status:** scraped
 
-### Insurance officer with ASF certification
-
-- **URL:** [https://www.romania.bnpparibas.com/en/jobs/insurance-officer-with-asf-certification/](https://www.romania.bnpparibas.com/en/jobs/insurance-officer-with-asf-certification/)
-- **Location:** București
-- **Status:** scraped
-
 ### Credit Analyst (basic)
 
 - **URL:** [https://www.romania.bnpparibas.com/en/jobs/credit-analyst-basic/](https://www.romania.bnpparibas.com/en/jobs/credit-analyst-basic/)
@@ -87,20 +81,6 @@ _Generated: 2026-12-30T13:52:46.083Z_
 - **URL:** [https://www.romania.bnpparibas.com/en/jobs/credit-analyst-with-german/](https://www.romania.bnpparibas.com/en/jobs/credit-analyst-with-german/)
 - **Work Mode:** hybrid
 - **Location:** Brașov
-- **Status:** scraped
-
-### Entry Level Model Risk Analyst
-
-- **URL:** [https://www.romania.bnpparibas.com/en/jobs/entry-level-model-risk-analyst/](https://www.romania.bnpparibas.com/en/jobs/entry-level-model-risk-analyst/)
-- **Location:** București
-- **Tags:** c++, c\#
-- **Status:** scraped
-
-### Model Risk Analyst (Hybrid)
-
-- **URL:** [https://www.romania.bnpparibas.com/en/jobs/model-risk-analyst-hybrid/](https://www.romania.bnpparibas.com/en/jobs/model-risk-analyst-hybrid/)
-- **Location:** București
-- **Tags:** c++, c\#
 - **Status:** scraped
 
 ### Test Analyst with French
@@ -161,12 +141,6 @@ _Generated: 2026-12-30T13:52:46.083Z_
 
 - **URL:** [https://www.romania.bnpparibas.com/en/jobs/group-lead-buyer-it-software/](https://www.romania.bnpparibas.com/en/jobs/group-lead-buyer-it-software/)
 - **Work Mode:** hybrid
-- **Location:** București
-- **Status:** scraped
-
-### Mainframe Production Engineer
-
-- **URL:** [https://www.romania.bnpparibas.com/en/jobs/mainframe-production-engineer/](https://www.romania.bnpparibas.com/en/jobs/mainframe-production-engineer/)
 - **Location:** București
 - **Status:** scraped
 
